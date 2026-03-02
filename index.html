@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SS Herbal India – Neuro Support Formula</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800;900&family=Hind:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --R: #C8102E;
+      --RD: #8B0000;
+      --CR: #FFF2F2;
+      --W: #FFFFFF;
+      --Y: #FFD700;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Hind', sans-serif;
+      background: linear-gradient(135deg, #c8c8c8 0%, #a0a0a0 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .page {
+      max-width: 450px;
+      width: 100%;
+      background: var(--W);
+      position: relative;
+      overflow: hidden;
+      padding-bottom: 70px;
+    }
+
+    .fam {
+      font-family: 'Baloo 2', cursive;
+    }
+
+    .sec-label {
+      font-family: 'Baloo 2', cursive;
+      font-weight: 900;
+      font-size: 20px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--R);
+      margin-bottom: 8px;
+    }
+
+    .sec-head {
+      font-family: 'Baloo 2', cursive;
+      font-weight: 900;
+      font-size: 2rem;
+      color: var(--RD);
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+
+    .sec-head span {
+      color: var(--R);
+    }
+
+    .sec-cream {
+      background: var(--CR);
+      padding: 32px 20px;
+    }
+
+    .sec-white {
+      background: var(--W);
+      padding: 32px 20px;
+    }
+
+    .sec-dark {
+      background: #150000;
+      padding: 32px 20px;
+    }
+
+    .sec-red {
+      background: linear-gradient(150deg, var(--RD) 0%, var(--R) 100%);
+      padding: 32px 20px;
+    }
+
+    .sep {
+      height: 8px;
+      background: linear-gradient(90deg, var(--R), var(--RD), var(--R));
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.04);
+      }
+    }
+
+    @keyframes floatBob {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    /* Modern card-style points layout */
+    .points-container {
+      display: grid;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .point-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(10px);
+    }
+
+    .point-card:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 215, 0, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .point-icon {
+      background: linear-gradient(135deg, #ff4757, #ff6b7a);
+      color: white;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(255, 71, 87, 0.3);
+    }
+
+    .point-text {
+      color: white;
+      font-size: 16px;
+      line-height: 1.5;
+      font-weight: 500;
+      flex: 1;
+    }
+
+    .point-text strong {
+      color: var(--Y);
+      font-weight: 700;
+    }
+
+    .arrow-down {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 24px;
+      animation: bounce 2s infinite;
+    }
+
+    .arrow-down svg {
+      width: 24px;
+      height: 24px;
+      fill: var(--Y);
+      filter: drop-shadow(0 2px 4px rgba(255, 215, 0, 0.3));
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+      }
+      40% {
+        transform: translateY(-5px);
+      }
+      60% {
+        transform: translateY(-3px);
+      }
+    }
+
+    @keyframes marqueeRun {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes glowBtn {
+
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(200, 16, 46, 0.5);
+      }
+
+      50% {
+        box-shadow: 0 0 0 14px rgba(200, 16, 46, 0);
+      }
+    }
+
+    .pulse-btn {
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    .float-img {
+      animation: floatBob 3s ease-in-out infinite;
+    }
+
+    .glow-btn {
+      animation: glowBtn 2s ease-in-out infinite;
+    }
+
+    .mq-wrap {
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .mq-inner {
+      display: inline-flex;
+      animation: marqueeRun 18s linear infinite;
+    }
+
+    .mq-item {
+      padding: 0 22px;
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .finput {
+      width: 100%;
+      border: 2.5px solid #ddd;
+      border-radius: 12px;
+      padding: 13px 16px;
+      font-family: 'Hind', sans-serif;
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s;
+      background: #fafafa;
+      margin-bottom: 12px;
+    }
+
+    .finput:focus {
+      border-color: var(--R);
+      background: #fff;
+    }
+
+    .sticky {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 450px;
+      z-index: 999;
+      background: linear-gradient(90deg, var(--RD), var(--R));
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 -6px 24px rgba(200, 16, 46, 0.5);
+    }
+
+    .pain-card {
+      background: var(--W);
+      border-radius: 14px;
+      padding: 16px 12px;
+      border-bottom: 4px solid var(--R);
+      box-shadow: 0 4px 16px rgba(200, 16, 46, 0.1);
+      text-align: center;
+    }
+
+    .ing-card {
+      background: var(--W);
+      border-radius: 16px;
+      padding: 18px;
+      border-left: 5px solid var(--R);
+      box-shadow: 0 4px 20px rgba(200, 16, 46, 0.09);
+      margin-bottom: 14px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .ing-icon {
+      width: 122px;
+      height: 122px;
+      min-width: 122px;
+      background: linear-gradient(135deg, var(--R), var(--RD));
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .step-num {
+      width: 50px;
+      height: 50px;
+      min-width: 50px;
+      background: linear-gradient(135deg, var(--R), var(--RD));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Baloo 2', cursive;
+      font-weight: 900;
+      font-size: 22px;
+      color: white;
+    }
+
+    .testi {
+      background: var(--W);
+      border-radius: 18px;
+      padding: 18px;
+      border-top: 5px solid var(--R);
+      box-shadow: 0 6px 24px rgba(200, 16, 46, 0.1);
+      margin-bottom: 14px;
+    }
+
+    .trust-circle {
+      width: 86px;
+      height: 86px;
+      background: linear-gradient(135deg, white, #f0f0f0);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      box-shadow: 0 4px 14px rgba(200, 16, 46, 0.35);
+    }
+
+    .offer-strip {
+      background: linear-gradient(135deg, var(--R), var(--RD));
+      border-radius: 16px;
+      padding: 18px 16px;
+      color: white;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 14px;
+      box-shadow: 0 6px 20px rgba(200, 16, 46, 0.3);
+    }
+
+    .offer-icon {
+      width: 56px;
+      height: 56px;
+      min-width: 56px;
+      background: rgba(255, 255, 255, 0.18);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+    }
+
+    .sym-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 16px;
+      background: var(--W);
+      border-radius: 12px;
+      margin-bottom: 10px;
+      border-left: 4px solid var(--R);
+      box-shadow: 0 2px 10px rgba(200, 16, 46, 0.07);
+    }
+
+    .warn-box {
+      background: #200000;
+      border-radius: 16px;
+      padding: 22px;
+      border: 2px solid var(--R);
+    }
+
+    details {
+      background: var(--W);
+      border-radius: 14px;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+
+    details summary {
+      padding: 16px;
+      font-family: 'Baloo 2', cursive;
+      font-weight: 800;
+      color: var(--RD);
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-left: 5px solid var(--R);
+      user-select: none;
+    }
+
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details .fb {
+      padding: 0 16px 16px;
+      font-size: 18px;
+      color: #111111;
+      line-height: 1.9;
+      border-left: 5px solid #FFE0E0;
+    }
+
+    details[open] summary {
+      background: #FFF0F0;
+    }
+
+    .arr {
+      transition: transform 0.3s;
+      font-size: 18px;
+      color: var(--R);
+    }
+
+    details[open] .arr {
+      transform: rotate(180deg);
+    }
+
+    .htag {
+      display: inline-block;
+      background: var(--Y);
+      color: var(--RD);
+      font-family: 'Baloo 2', cursive;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 4px 14px;
+      border-radius: 50px;
+      letter-spacing: 0.5px;
+    }
+
+    .rtag {
+      display: inline-block;
+      background: var(--R);
+      color: white;
+      font-family: 'Baloo 2', cursive;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 4px 14px;
+      border-radius: 50px;
+    }
+
+    .cert-card {
+      background: var(--CR);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      border: 2px solid rgba(200, 16, 46, 0.15);
+    }
+
+    .prod-hero {
+      background: linear-gradient(160deg, var(--RD) 0%, var(--R) 100%);
+      position: relative;
+      overflow: hidden;
+      
+    }
+
+    .prod-hero::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .prod-hero::after {
+      content: '';
+      position: absolute;
+      bottom: -60px;
+      left: -60px;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.05);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+
+    <!-- ══════════════════ TOP NAVBAR ══════════════════ -->
+    <div
+      style="background:var(--RD);padding:10px 18px;display:flex;align-items:center;justify-content:space-between;position:fixed;top:0;left:50%;transform:translateX(-50%);width:100%;max-width:450px;z-index:998;box-shadow:0 2px 12px rgba(0,0,0,0.3);">
+      <img src="./Image/logo.avif" alt="SS Herbal India" style="height:38px;object-fit:contain;"
+        onerror="this.style.display='none';document.getElementById('bn').style.display='block'" />
+      <span id="bn" style="display:none;font-family:'Baloo 2',cursive;font-weight:900;color:white;font-size:18px;">SS
+        Herbal India</span>
+      <div style="display:flex;gap:6px;">
+        <span class="htag">AYUSH ✓</span>
+        <span class="rtag">GMP ✓</span>
+      </div>
+    </div>
+
+    <!-- ══════════════════ MARQUEE ══════════════════ -->
+    <div style="background:var(--R);padding:9px 0;margin-top: 55px;">
+      <div class="mq-wrap">
+        <div class="mq-inner">
+          <span class="mq-item" style="color:#FFD700;">🔥 सीमित स्टॉक!</span>
+          <span class="mq-item" style="color:white;">🚚 FREE होम डिलीवरी</span>
+          <span class="mq-item" style="color:#FFD700;">🎁 FREE Diet Chart</span>
+          <span class="mq-item" style="color:white;">💰 10% एक्स्ट्रा छूट</span>
+          <span class="mq-item" style="color:#FFD700;">💵 Cash on Delivery</span>
+          <span class="mq-item" style="color:white;">📞 FREE Counselling</span>
+          <span class="mq-item" style="color:#FFD700;">🔥 सीमित स्टॉक!</span>
+          <span class="mq-item" style="color:white;">🚚 FREE होम डिलीवरी</span>
+          <span class="mq-item" style="color:#FFD700;">🎁 FREE Diet Chart</span>
+          <span class="mq-item" style="color:white;">💰 10% एक्स्ट्रा छूट</span>
+          <span class="mq-item" style="color:#FFD700;">💵 Cash on Delivery</span>
+          <span class="mq-item" style="color:white;">📞 FREE Counselling</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════ SECTION 1: 🔴 HOOK ══════════════════ -->
+    <div class="prod-hero">
+      <img src="./Image/hook.png" alt="">
+      <div style="position:relative;z-index:2;padding: 28px 20px 0;">
+        <div style="margin-bottom:14px;">
+          <span
+            style="background:rgba(255,255,255,0.18);color:white;font-family:'Baloo 2',cursive;font-weight:700;font-size:12px;padding:5px 14px;border-radius:50px;letter-spacing:1px;">⚠️
+            क्या आपके साथ भी ऐसा होता है?</span>
+        </div>
+        <h1
+          style="font-family:'Baloo 2', cursive; text-align: center; font-weight:900;font-size:2.8rem;color:white;line-height:1.2;margin-bottom:16px;">
+          आपके हाथ सिर्फ
+          <span style="color:var(--Y);">कांप नहीं रहे…</span>
+          आपकी जिंदगी धीरे-धीरे
+          <span style="color:var(--Y);">नियंत्रण से बाहर</span> जा रही है?
+        </h1>
+        <div
+          style="background:rgba(0,0,0,0.35);border-radius:20px;padding:24px;margin-bottom:20px;border:1px solid rgba(255,255,255,0.2);backdrop-filter:blur(10px);">
+          <div class="points-container">
+            <div class="point-card">
+              <div class="point-icon">📅</div>
+              <div class="point-text">आज <strong>हल्का कांपना</strong> है।</div>
+            </div>
+            <div class="arrow-down">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 16l-6-6h12z"/>
+              </svg>
+            </div>
+            <div class="point-card">
+              <div class="point-icon">🤚</div>
+              <div class="point-text">कल <strong>कोई चीज़ पकड़ना मुश्किल</strong> होगा।</div>
+            </div>
+            <div class="arrow-down">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 16l-6-6h12z"/>
+              </svg>
+            </div>
+            <div class="point-card">
+              <div class="point-icon">💬</div>
+              <div class="point-text">फिर लोग पूछेंगे — <strong>"सब ठीक तो है?"</strong></div>
+            </div>
+            <div class="arrow-down">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 16l-6-6h12z"/>
+              </svg>
+            </div>
+            <div class="point-card">
+              <div class="point-icon">😔</div>
+              <div class="point-text">धीरे-धीरे <strong>आत्मविश्वास कम</strong> होने लगता है।</div>
+            </div>
+            <div class="arrow-down">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 16l-6-6h12z"/>
+              </svg>
+            </div>
+            <div class="point-card">
+              <div class="point-icon">👥</div>
+              <div class="point-text">लोगों से <strong>मिलना कम</strong> हो जाता है।</div>
+            </div>
+            <div class="arrow-down">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 16l-6-6h12z"/>
+              </svg>
+            </div>
+            <div class="point-card">
+              <div class="point-icon">😰</div>
+              <div class="point-text">अंदर ही अंदर <strong>डर बढ़ता</strong> है।</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <!-- hero wave -->
+    <div style="background:var(--CR);line-height:0;">
+      <svg viewBox="0 0 450 50" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"
+        style="height:50px;width:100%;display:block;">
+        <path d="M0,0 Q113,50 225,28 Q337,6 450,42 L450,0 Z" fill="#C8102E" />
+      </svg>
+    </div>
+
+    <!-- ══════════════════ SECTION 2: 💢 PAIN DETAILING / PROBLEM CAUSE ══════════════════ -->
+    <div class="sep"></div>
+
+    <section class="sec-cream">
+      <div class="sec-label">💢 समस्या का विस्तार</div>
+      <h2 class="sec-head">हाथ या पैर कांपना<br /><span>क्यों होता है?</span></h2>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px;">
+
+        <div class="pain-card">
+          <div
+            style="width:160px;height:160px;border-radius:14px;overflow:hidden;margin:0 auto 10px;box-shadow:0 4px 12px rgba(200,16,46,0.18);">
+            <img src="./Image/Pro1.png" alt="नर्वस सिस्टम"
+              style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='linear-gradient(135deg,#C8102E,#8B0000)';this.style.display='none';this.parentElement.innerHTML+='<span style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;\'>🧠</span>'" />
+          </div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:800;font-size:13px;color:var(--RD);margin-bottom:4px;">
+            नर्वस सिस्टम असंतुलन</p>
+          <p style="font-size:18px;font-weight:600;color:#000;line-height:1.5;">मस्तिष्क तक सिग्नल ट्रांसमिशन में कमजोरी
+          </p>
+        </div>
+
+        <div class="pain-card">
+          <div
+            style="width:160px;height:160px;border-radius:14px;overflow:hidden;margin:0 auto 10px;box-shadow:0 4px 12px rgba(200,16,46,0.18);">
+            <img src="./Image/Pro2.png" alt="वात दोष" style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='linear-gradient(135deg,#C8102E,#8B0000)';this.style.display='none';this.parentElement.innerHTML+='<span style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;\'>🌀</span>'" />
+          </div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:800;font-size:13px;color:var(--RD);margin-bottom:4px;">
+            बढ़ा हुआ वात दोष</p>
+          <p style="font-size:18px;font-weight:600;color:#000;line-height:1.5;">अस्थिरता और सूक्ष्म कंपन का कारण</p>
+        </div>
+
+        <div class="pain-card">
+          <div
+            style="width:160px;height:160px;border-radius:14px;overflow:hidden;margin:0 auto 10px;box-shadow:0 4px 12px rgba(200,16,46,0.18);">
+            <img src="./Image/Pro3.png" alt="तनाव" style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='linear-gradient(135deg,#C8102E,#8B0000)';this.style.display='none';this.parentElement.innerHTML+='<span style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;\'>😓</span>'" />
+          </div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:800;font-size:13px;color:var(--RD);margin-bottom:4px;">
+            लगातार तनाव</p>
+          <p style="font-size:18px;font-weight:600;color:#000;line-height:1.5;">मानसिक दबाव से नर्व कमजोर</p>
+        </div>
+
+        <div class="pain-card">
+          <div
+            style="width:160px;height:160px;border-radius:14px;overflow:hidden;margin:0 auto 10px;box-shadow:0 4px 12px rgba(200,16,46,0.18);">
+            <img src="./Image/Pro4.png" alt="हार्मोनल" style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='linear-gradient(135deg,#C8102E,#8B0000)';this.style.display='none';this.parentElement.innerHTML+='<span style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:30px;\'>⚡</span>'" />
+          </div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:800;font-size:13px;color:var(--RD);margin-bottom:4px;">
+            हार्मोनल गड़बड़ी</p>
+          <p style="font-size:18px;font-weight:600;color:#000;line-height:1.5;">शरीर का नियंत्रण अस्थिर होना</p>
+        </div>
+
+        <div class="pain-card" style="grid-column:span 2;border-bottom:4px solid var(--RD);">
+          <div
+            style="width:220px;height:220px;border-radius:16px;overflow:hidden;margin:0 auto 10px;box-shadow:0 4px 14px rgba(200,16,46,0.18);">
+            <img src="./Image/Pro5.png" alt="पोषण" style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='linear-gradient(135deg,#C8102E,#8B0000)';this.style.display='none';this.parentElement.innerHTML+='<span style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:34px;\'>🥗</span>'" />
+          </div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:800;font-size:13px;color:var(--RD);margin-bottom:4px;">
+            पोषण की कमी</p>
+          <p style="font-size:18px;font-weight:600;color:#000;line-height:1.6;">जब नसों की शक्ति कमजोर होती है, तो शरीर
+            का नियंत्रण धीरे-धीरे अस्थिर होने लगता है।</p>
+        </div>
+
+      </div>
+
+      <div style="background:var(--RD);border-radius:18px;padding:20px;">
+        <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.5rem;color:var(--Y);margin-bottom:14px;">🚨
+          लक्षण जो अक्सर नजरअंदाज किए जाते हैं:</p>
+
+        <div class="sym-row">
+          <div
+            style="width:132px;height:132px;min-width:132px;border-radius:12px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,0.2);">
+            <img src="./Image/Sim1.png" alt="कंपन" style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='#fff1f1';this.style.display='none';this.parentElement.innerHTML='<span style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;\'>🥛</span>'" />
+          </div>
+          <div>
+            <p style="font-weight:700;font-size:18px;color:var(--RD);">गिलास पकड़ते समय कंपन</p>
+            <p style="font-size:18px;color:#000; font-weight:600">हाथ अनियंत्रित होने लगते हैं</p>
+          </div>
+        </div>
+
+        <div class="sym-row">
+          <div
+            style="width:132px;height:132px;min-width:132px;border-radius:12px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,0.2);">
+            <img src="./Image/Sim2.png" alt="लिखावट" style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='#fff1f1';this.style.display='none';this.parentElement.innerHTML='<span style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;\'>✍️</span>'" />
+          </div>
+          <div>
+            <p style="font-weight:700;font-size:18px;color:var(--RD);">लिखावट बिगड़ना</p>
+            <p style="font-size:18px;color:#000; font-weight:600">पेन पर नियंत्रण कम होना</p>
+          </div>
+        </div>
+
+        <div class="sym-row">
+          <div
+            style="width:132px;height:132px;min-width:132px;border-radius:12px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,0.2);">
+            <img src="./Image/Sim3.png" alt="मोबाइल" style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='#fff1f1';this.style.display='none';this.parentElement.innerHTML='<span style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;\'>📱</span>'" />
+          </div>
+          <div>
+            <p style="font-weight:700;font-size:18px;color:var(--RD);">मोबाइल पकड़ते समय हलचल</p>
+            <p style="font-size:18px;color:#000; font-weight:600">टाइप करना मुश्किल लगना</p>
+          </div>
+        </div>
+
+        <div class="sym-row" style="margin-bottom:0;">
+          <div
+            style="width:132px;height:132px;min-width:132px;border-radius:12px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,0.2);">
+            <img src="./Image/Sim4.png" alt="कंपन बैठते" style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='#fff1f1';this.style.display='none';this.parentElement.innerHTML='<span style=\'display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;\'>🪑</span>'" />
+          </div>
+          <div>
+            <p style="font-weight:700;font-size:18px;color:var(--RD);">बैठते समय भी हल्का कंपन</p>
+            <p style="font-size:18px;color:#000; font-weight:600">आराम करने पर भी राहत नहीं</p>
+          </div>
+        </div>
+
+        <div
+          style="margin-top:14px;background:rgba(255,215,0,0.15);border-radius:12px;padding:12px;border:1px solid rgba(255,215,0,0.3);">
+          <p style="font-size:20px;color:var(--Y);font-weight:600;text-align:center;">⚠️ समस्या को समय रहते संभालना
+            जरूरी है।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ SECTION 3: ⚠ WARNING / PARKINSON'S ══════════════════ -->
+    <div class="sep"></div>
+    <section class="sec-dark">
+      <div style="text-align:center;margin-bottom:20px;">
+        <div style="font-size:58px;margin-bottom:12px;">⚠️</div>
+        <h2 style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.5rem;color:var(--Y);line-height:1.3;">
+          अगर यह स्थिति<br />बढ़ती रहती है…
+        </h2>
+      </div>
+      <div class="warn-box" style="text-align:center;">
+        <p style="font-size:14px;color:#f5f5f5;line-height:1.9;">कुछ मामलों में यह</p>
+        <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.9rem;color:var(--Y);margin:10px 0;">
+          Parkinson's Disease</p>
+        <p style="font-size:14px;color:#f5f5f5;line-height:1.9;">जैसी <strong style="color:var(--Y);">न्यूरोलॉजिकल
+            स्थिति</strong> का<br />संकेत भी हो सकती है।</p>
+      </div>
+      <div
+        style="background:rgba(255,215,0,0.1);border-radius:16px;padding:18px;margin-top:18px;border:2px solid rgba(255,215,0,0.3);">
+        <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:15px;color:var(--Y);margin-bottom:10px;">⚠
+          समस्या सिर्फ हाथ या पैर की नहीं है।</p>
+        <p style="font-size:13px;color:#ccc;line-height:1.9;">यह आपके <strong style="color:white;">नर्वस
+            सिस्टम</strong>, <strong style="color:white;">मानसिक संतुलन</strong> और <strong
+            style="color:white;">भविष्य</strong> से जुड़ी है।<br /><strong style="color:var(--Y);">समस्या को समय रहते
+            संभालना जरूरी है।</strong></p>
+      </div>
+    </section>
+
+    <div style="background:var(--CR);line-height:0;">
+      <svg viewBox="0 0 450 40" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"
+        style="height:40px;width:100%;display:block;">
+        <path d="M0,40 L450,40 L450,0 Q225,40 0,0 Z" fill="#150000" />
+      </svg>
+    </div>
+
+    <!-- ══════════════════ SECTION 4: 🌿 PRODUCT INTRODUCTION ══════════════════ -->
+    <div class="sep"></div>
+    <section class="sec-cream">
+      <div style="text-align:center;margin-bottom:20px;">
+        <div class="sec-label" style="text-align:center;font-size: 1.5rem;">🌿 समाधान — प्रस्तुत है</div>
+        <span
+          style="background:var(--R);color:white;font-family:'Baloo 2',cursive;font-weight:900;font-size:16px;padding:7px 22px;border-radius:50px;display:inline-block;margin-bottom:14px;box-shadow:0 4px 14px rgba(200,16,46,0.35);">✨
+          नया विशेष फॉर्मूला</span>
+        <h2
+          style="font-family:'Baloo 2',cursive;font-weight:900;font-size:2rem;color:var(--RD);line-height:1.2;margin-bottom:10px;">
+          SS Herbal India<br /><span style="color:var(--R);">Neuro Support Formula</span>
+        </h2>
+        <p style="font-size:16px;color:#666;line-height:1.9;">एक विशेष आयुर्वेदिक संयोजन जो<br /><strong>नर्वस सिस्टम
+            संतुलन</strong> और <strong>कंपकंपी नियंत्रण</strong> में सहायक है।</p>
+      </div>
+
+      <div style="display:flex;justify-content:center;margin-bottom:22px;">
+        <div
+          style="background:linear-gradient(135deg,#FFE0E0,#fff);border-radius:28px;padding:22px;box-shadow:0 14px 40px rgba(200,16,46,0.2);position:relative;">
+          <img src="./Image/2.png" class="w-full h-auto rounded-3xl shadow-3xl " alt="Neuro Support Formula Bottle"
+            style="object-fit:contain;display:block;"
+            onerror="this.style.cssText='width:175px;height:215px;background:#f9e0e0;border-radius:20px;display:block;'" />
+          <div
+            style="position:absolute;top:-14px;left:-14px;background:var(--Y);color:var(--RD);font-family:'Baloo 2',cursive;font-weight:900;font-size:11px;padding:6px 12px;border-radius:50px;white-space:nowrap;box-shadow:0 3px 12px rgba(0,0,0,0.2);">
+            ✅ AYUSH Registered</div>
+          <div
+            style="position:absolute;bottom:-14px;right:-14px;background:var(--RD);color:white;font-family:'Baloo 2',cursive;font-weight:900;font-size:11px;padding:6px 12px;border-radius:50px;white-space:nowrap;box-shadow:0 3px 12px rgba(0,0,0,0.2);">
+            🔬 Lab Tested</div>
+        </div>
+      </div>
+
+      <div style="background:white;border-radius:16px;padding:18px;margin-bottom:20px;border:2px dashed var(--R);">
+        <p
+          style="font-family:'Baloo 2',cursive;font-weight:900;font-size:18px;color:var(--RD);text-align:center;margin-bottom:12px;">
+          यह कोई सामान्य सप्लीमेंट नहीं —</p>
+        <p style="font-size:16px;color:#555;text-align:center;line-height:1.8;">यह <strong style="color:var(--R);">नर्वस
+            सिस्टम सपोर्ट</strong> पर केंद्रित विशेष फॉर्मूला है जो आयुर्वेद की शक्ति से बनाया गया है।</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;">
+        <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;">
+          <div class="trust-circle"><img src="./Image/trust1.png" alt="">
+          </div>
+          <span style="font-size:20px;font-weight:700;color:var(--RD);line-height:1.3;">AYUSH<br />Registered</span>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;">
+          <div class="trust-circle"><img src="./Image/trust2.png" alt=""></div>
+          <span style="font-size:20px;font-weight:700;color:var(--RD);line-height:1.3;">GMP<br />Certified</span>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;">
+          <div class="trust-circle"><img src="./Image/trust3.png" alt="Lab Tested"></div>
+          <span style="font-size:20px;font-weight:700;color:var(--RD);line-height:1.3;">Lab<br />Tested</span>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;">
+          <div class="trust-circle"><img src="./Image/trust4.png" alt="ISO Certified"></div>
+          <span style="font-size:20px;font-weight:700;color:var(--RD);line-height:1.3;">ISO<br />Certified</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ SECTION 5: ⚙ HOW IT WORKS ══════════════════ -->
+    <div class="sep"></div>
+
+    <section class="sec-white">
+      <div class="sec-label">⚙️ कार्यप्रणाली — Mechanism</div>
+      <h2 class="sec-head">यह फॉर्मूला<br /><span>3 स्तर पर काम करता है</span></h2>
+
+      <!-- Card 1 -->
+      <div style="background:var(--CR);border-radius:20px;margin-bottom:14px;position:relative;overflow:hidden;">
+        <div
+          style="position:absolute;top:0;right:0;width:90px;height:90px;background:rgba(200,16,46,0.06);border-radius:0 20px 0 90px;">
+        </div>
+        <!-- Top image full width -->
+        <div style="width:100%;height:340px;overflow:hidden;border-radius:20px 20px 0 0;">
+          <img src="./Image/Improve1.png" alt="नर्व टोनिंग"
+            style="width:100%;height:100%;object-fit:cover;display:block;"
+            onerror="this.parentElement.style.cssText='width:100%;height:150px;background:linear-gradient(135deg,#C8102E,#8B0000);border-radius:20px 20px 0 0;display:flex;align-items:center;justify-content:center;';this.style.display='none';this.parentElement.innerHTML='<span style=font-size:132px>🧬</span>'" />
+        </div>
+        <!-- Content below image -->
+        <div style="padding:18px 20px 20px;">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+            <div class="step-num" style="width:36px;height:36px;font-size:16px;min-width:36px;">1</div>
+            <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.5rem;color:var(--RD);">🧬 नर्व टोनिंग
+            </p>
+          </div>
+          <p style="font-size:16px;color:#555;line-height:1.9;">स्नायु तंत्र को पोषण देकर सिग्नल स्थिरता में सहायता करता
+            है। कमजोर नसों को मजबूती मिलती है और संचरण सुधरता है। नर्व-से-नर्व कनेक्शन मजबूत होता है।</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div style="background:var(--CR);border-radius:20px;margin-bottom:14px;position:relative;overflow:hidden;">
+        <div
+          style="position:absolute;top:0;right:0;width:90px;height:90px;background:rgba(200,16,46,0.06);border-radius:0 20px 0 90px;">
+        </div>
+        <div style="width:100%;height:340px;overflow:hidden;border-radius:20px 20px 0 0;">
+          <img src="./Image/Improve2.png" alt="वात संतुलन"
+            style="width:100%;height:100%;object-fit:cover;display:block;"
+            onerror="this.parentElement.style.cssText='width:100%;height:340px;background:linear-gradient(135deg,#C8102E,#8B0000);border-radius:20px 20px 0 0;display:flex;align-items:center;justify-content:center;';this.style.display='none';this.parentElement.innerHTML='<span style=font-size:48px>🌊</span>'" />
+        </div>
+        <div style="padding:18px 20px 20px;">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+            <div class="step-num" style="width:36px;height:36px;font-size:16px;min-width:36px;">2</div>
+            <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.5rem;color:var(--RD);">🌊 वात संतुलन</p>
+          </div>
+          <p style="font-size:16px;color:#555;line-height:1.9;">अस्थिरता और सूक्ष्म कंपन को कम करने में सहायक। आयुर्वेद
+            में कंपकंपी को "वात विकार" से जोड़ा जाता है — यह फॉर्मूला इसी पर केंद्रित है। वात को जड़ से संतुलित करता है।
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div style="background:var(--CR);border-radius:20px;position:relative;overflow:hidden;">
+        <div
+          style="position:absolute;top:0;right:0;width:90px;height:90px;background:rgba(200,16,46,0.06);border-radius:0 20px 0 90px;">
+        </div>
+        <div style="width:100%;height:340px;overflow:hidden;border-radius:20px 20px 0 0;">
+          <img src="./Image/Improve3.png" alt="मानसिक शांति"
+            style="width:100%;height:100%;object-fit:cover;display:block;"
+            onerror="this.parentElement.style.cssText='width:100%;height:150px;background:linear-gradient(135deg,#C8102E,#8B0000);border-radius:20px 20px 0 0;display:flex;align-items:center;justify-content:center;';this.style.display='none';this.parentElement.innerHTML='<span style=font-size:48px>☮️</span>'" />
+        </div>
+        <div style="padding:18px 20px 20px;">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+            <div class="step-num" style="width:36px;height:36px;font-size:16px;min-width:36px;">3</div>
+            <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.5rem;color:var(--RD);">☮️ मानसिक शांति
+            </p>
+          </div>
+          <p style="font-size:16px;color:#555;line-height:1.9;">तनाव कम कर मस्तिष्क-नर्व समन्वय को समर्थन। मानसिक संतुलन
+            से शरीर का नियंत्रण मजबूत होता है। मन और शरीर दोनों को स्थिरता मिलती है।</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════ SECTION 6: 👨‍⚕ DOCTOR RECOMMENDATION ══════════════════ -->
+    <div class="sep"></div>
+    <section class="sec-red">
+      <div style="text-align:center;margin-bottom:22px;">
+        <!-- <div style="font-size:58px;margin-bottom:10px;">👨‍⚕️</div> -->
+        <div
+          style="font-family:'Baloo 2',cursive;font-weight:900;font-size:11px;letter-spacing:2px;color:rgba(255,255,255,0.7);margin-bottom:8px;">
+          <!-- RECOMMENDATION REASON</div> -->
+          <h2
+            style="font-family:'Baloo 2',cursive; margin-bottom: 20px; font-weight:900;font-size:1.8rem;color:white;line-height:1.3;">
+            डॉक्टर
+            और आयुर्वेद<br />विशेषज्ञ क्यों सलाह देते हैं?</h2>
+        </div>
+        <img src="./Image/1.png" class="w-full h-auto mb-8 shadow-xl rounded-3xl " alt="">
+        <div
+          style="background:rgba(0,0,0,0.25);border-radius:18px;padding:20px;margin-bottom:16px;border:1px solid rgba(255,255,255,0.15);">
+          <p style="font-size:24px;font-weight:600; color:white;line-height:1.9;">आयुर्वेद में कंपकंपी को <strong
+              style="color:var(--Y);">"वात विकार"</strong> से जोड़ा जाता है।<br /><br />अनुभवी वैद्य और चिकित्सकीय
+            परामर्श
+            के आधार पर विकसित यह संयोजन विशेष रूप से नर्वस सिस्टम को सपोर्ट करने के लिए तैयार किया गया है।</p>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div
+            style="background:rgba(255,255,255,0.15);border-radius:14px;padding:16px;display:flex;align-items:center;gap:14px;border-left:4px solid var(--Y);">
+            <span style="font-size:30px;">💪</span>
+            <div>
+              <p style="font-family:'Baloo 2',cursive;font-weight:900; text-align: left; color:white;font-size:20px;">
+                स्नायु बलवर्धक</p>
+              <p style="font-size:18px;text-align: left; color:rgba(255,255,255,0.85);margin-top:3px;line-height:1.5;">
+                नर्व को अंदर से मजबूत
+                बनाता है — स्थायी परिणाम के लिए</p>
+            </div>
+          </div>
+          <div
+            style="background:rgba(255,255,255,0.15);border-radius:14px;padding:16px;display:flex;align-items:center;gap:14px;border-left:4px solid var(--Y);">
+            <span style="font-size:30px;">🧠</span>
+            <div>
+              <p style="font-family:'Baloo 2',cursive;font-weight:900;text-align: left; color:white;font-size:20px;">
+                मस्तिष्क पोषक</p>
+              <p style="text-align: left;font-size:18px;color:rgba(255,255,255,0.85);margin-top:3px;line-height:1.5;">
+                मस्तिष्क को आवश्यक
+                पोषण — याददाश्त और फोकस में सुधार</p>
+            </div>
+          </div>
+          <div
+            style="background:rgba(255,255,255,0.15);border-radius:14px;padding:16px;display:flex;align-items:center;gap:14px;border-left:4px solid var(--Y);">
+            <span style="font-size:30px;">🕐</span>
+            <div>
+              <p style="font-family:'Baloo 2',cursive;font-weight:900;text-align: left;color:white;font-size:20px;">
+                दीर्घकालिक उपयोग के लिए
+                उपयुक्त</p>
+              <p style="font-size:18px;color:rgba(255,255,255,0.85);text-align: left;margin-top:3px;line-height:1.5;">
+                चिकित्सकीय सलाह के
+                अनुसार नियमित उपयोग करें</p>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════ SECTION 7: 🌱 KEY INGREDIENTS ══════════════════ -->
+    <div class="sep"></div>
+
+    <section class="sec-cream">
+      <div class="sec-label">🌱 मुख्य सामग्री — Key Ingredients</div>
+      <h2 class="sec-head">प्रकृति की शक्ति से<br /><span>बना विशेष फॉर्मूला</span></h2>
+
+      <div class="ing-card">
+        <div class="ing-icon" style="overflow:hidden;padding:0;">
+          <img src="./Image/Ind1.png" alt="अश्वगंधा"
+            style="width:100%;height:100%;object-fit:cover;display:block;border-radius:14px;"
+            onerror="this.style.display='none';this.parentElement.style.fontSize='24px';this.parentElement.innerHTML='🌿'" />
+        </div>
+        <div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.2rem;color:var(--RD);margin-bottom:6px;">
+            अश्वगंधा</p>
+          <p style="font-size:15px;color:#000000;line-height:1.8;"><strong style="color:var(--RD);">नर्व स्ट्रेंथ और
+              तनाव नियंत्रण</strong> में सहायक। सदियों से आयुर्वेद में उपयोग होने वाली औषधि। शरीर और मन दोनों को बल देती
+            है। एडाप्टोजेन के रूप में तनाव से रक्षा करती है।</p>
+        </div>
+      </div>
+
+      <div class="ing-card">
+        <div class="ing-icon" style="overflow:hidden;padding:0;">
+          <img src="./Image/Ind2.png" alt="ब्राह्मी"
+            style="width:100%;height:100%;object-fit:cover;display:block;border-radius:14px;"
+            onerror="this.style.display='none';this.parentElement.style.fontSize='24px';this.parentElement.innerHTML='🧠'" />
+        </div>
+        <div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.2rem;color:var(--RD);margin-bottom:6px;">
+            ब्राह्मी</p>
+          <p style="font-size:15px;color:#000000;line-height:1.8;"><strong style="color:var(--RD);">मस्तिष्क पोषण और
+              मानसिक संतुलन</strong>। स्मृति, एकाग्रता और नर्व-ब्रेन समन्वय को बेहतर बनाती है। आयुर्वेद की सबसे प्रसिद्ध
+            मस्तिष्क औषधि।</p>
+        </div>
+      </div>
+
+      <div class="ing-card">
+        <div class="ing-icon" style="overflow:hidden;padding:0;">
+          <img src="./Image/Ind3.png" alt="कौंच बीज"
+            style="width:100%;height:100%;object-fit:cover;display:block;border-radius:14px;"
+            onerror="this.style.display='none';this.parentElement.style.fontSize='24px';this.parentElement.innerHTML='💊'" />
+        </div>
+        <div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.2rem;color:var(--RD);margin-bottom:6px;">
+            कौंच बीज</p>
+          <p style="font-size:15px;color:#090909;line-height:1.8;"><strong style="color:var(--RD);">न्यूरो
+              सपोर्ट</strong> के लिए प्रसिद्ध। स्नायु तंत्र को बल देता है और न्यूरोट्रांसमीटर संतुलन में मदद करता है।
+            विशेष रूप से मोटर नर्व्स के लिए उपयोगी।</p>
+        </div>
+      </div>
+
+      <div class="ing-card" style="margin-bottom:0;">
+        <div class="ing-icon" style="overflow:hidden;padding:0;">
+          <img src="./Image/Ind4.png" alt="वात संतुलन औषधियाँ"
+            style="width:100%;height:100%;object-fit:cover;display:block;border-radius:14px;"
+            onerror="this.style.display='none';this.parentElement.style.fontSize='24px';this.parentElement.innerHTML='🌸'" />
+        </div>
+        <div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.2rem;color:var(--RD);margin-bottom:6px;">
+            अन्य वात संतुलन औषधियाँ</p>
+          <p style="font-size:15px;color:#010101;line-height:1.8;"><strong style="color:var(--RD);">संपूर्ण स्नायु
+              समर्थन</strong> के लिए विशेष मिश्रण। वात दोष को संतुलित कर समग्र तंत्रिका स्वास्थ्य में सहायक। हर सामग्री
+            एक-दूसरे को बढ़ाती है।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ SECTION 8: 🛡 CERTIFIED & TRUSTED ══════════════════ -->
+    <div class="sep"></div>
+
+    <section class="sec-white">
+      <div class="sec-label">🛡️ प्रमाणित और विश्वसनीय — Certified & Trusted</div>
+      <h2 class="sec-head">आपको भरोसा<br /><span>और सुरक्षा दोनों</span></h2>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px;">
+
+        <!-- Card 1 -->
+        <div class="cert-card" style="display:flex;flex-direction:column;align-items:center;">
+          <div
+            style="width:132px;height:132px;border-radius:20px;overflow:hidden;background:var(--CR);border:2px solid rgba(200,16,46,0.15);display:flex;align-items:center;justify-content:center;margin-bottom:10px;box-shadow:0 4px 12px rgba(200,16,46,0.12);">
+            <img src="./Image/trust1.png" alt="AYUSH" style="width:100%;height:100%;object-fit:contain;padding:6px;"
+              onerror="this.style.display='none';this.parentElement.innerHTML+='<span style=\'font-size:34px;\'>🏛️</span>'" />
+          </div>
+          <p
+            style="font-family:'Baloo 2',cursive;font-weight:900;color:var(--RD);font-size:24px;margin-bottom:5px;text-align:center;">
+            AYUSH Registered</p>
+          <p style="font-size:16px;color:#000000;font-weight:600;line-height:1.5;text-align:center;">सरकारी आयुष
+            मंत्रालय द्वारा मान्यता प्राप्त</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="cert-card" style="display:flex;flex-direction:column;align-items:center;">
+          <div
+            style="width:132px;height:132px;border-radius:20px;overflow:hidden;background:var(--CR);border:2px solid rgba(200,16,46,0.15);display:flex;align-items:center;justify-content:center;margin-bottom:10px;box-shadow:0 4px 12px rgba(200,16,46,0.12);">
+            <img src="./Image/trust2.png" alt="GMP" style="width:100%;height:100%;object-fit:contain;padding:6px;"
+              onerror="this.style.display='none';this.parentElement.innerHTML+='<span style=\'font-size:34px;\'>🏭</span>'" />
+          </div>
+          <p
+            style="font-family:'Baloo 2',cursive;font-weight:900;color:var(--RD);font-size:24px;margin-bottom:5px;text-align:center;">
+            GMP Certified</p>
+          <p style="font-size:16px;color:#000000;font-weight:600;line-height:1.5;text-align:center;">उच्चतम निर्माण
+            मानकों के अनुसार</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="cert-card" style="display:flex;flex-direction:column;align-items:center;">
+          <div
+            style="width:132px;height:132px;border-radius:20px;overflow:hidden;background:var(--CR);border:2px solid rgba(200,16,46,0.15);display:flex;align-items:center;justify-content:center;margin-bottom:10px;box-shadow:0 4px 12px rgba(200,16,46,0.12);">
+            <img src="./Image/trust3.png" alt="Lab Tested"
+              style="width:100%;height:100%;object-fit:contain;padding:6px;"
+              onerror="this.style.display='none';this.parentElement.innerHTML+='<span style=\'font-size:34px;\'>🔬</span>'" />
+          </div>
+          <p
+            style="font-family:'Baloo 2',cursive;font-weight:900;color:var(--RD);font-size:24px;margin-bottom:5px;text-align:center;">
+            Lab Tested</p>
+          <p style="font-size:16px;color:#080808;font-weight:600;line-height:1.5;text-align:center;">Internal & External
+            Lab में पूर्ण परीक्षण</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="cert-card" style="display:flex;flex-direction:column;align-items:center;">
+          <div
+            style="width:132px;height:132px;border-radius:20px;overflow:hidden;background:var(--CR);border:2px solid rgba(200,16,46,0.15);display:flex;align-items:center;justify-content:center;margin-bottom:10px;box-shadow:0 4px 12px rgba(200,16,46,0.12);">
+            <img src="./Image/trust4.png" alt="ISO" style="width:100%;height:100%;object-fit:contain;padding:6px;"
+              onerror="this.style.display='none';this.parentElement.innerHTML+='<span style=\'font-size:34px;\'>📋</span>'" />
+          </div>
+          <p
+            style="font-family:'Baloo 2',cursive;font-weight:900;color:var(--RD);font-size:24px;margin-bottom:5px;text-align:center;">
+            ISO Certified</p>
+          <p style="font-size:16px;font-weight:600;color:#010101;line-height:1.5;text-align:center;">अंतर्राष्ट्रीय
+            गुणवत्ता मानक प्रमाणित</p>
+        </div>
+
+      </div>
+
+      <!-- Bottom Quality strip -->
+      <div
+        style="background:linear-gradient(135deg,var(--RD),var(--R));border-radius:18px;padding:20px;display:flex;align-items:center;gap:14px;box-shadow:0 8px 24px rgba(200,16,46,0.3);">
+        <div
+          style="width:52px;height:52px;min-width:52px;background:rgba(255,255,255,0.15);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:30px;flex-shrink:0;">
+          ✅</div>
+        <div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:900;color:white;font-size:15px;margin-bottom:4px;">Quality
+            Controlled Manufacturing</p>
+          <p style="font-size:12px;color:rgba(255,255,255,0.88);line-height:1.7;">प्रत्येक बैच की गुणवत्ता जाँच। Doctor
+            Supervised Formulation. आपकी सुरक्षा हमारी प्राथमिकता है।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ SECTION 9: 🎁 OFFER SECTION ══════════════════ -->
+    <div class="sep"></div>
+    <section class="sec-red">
+      <div style="text-align:center;margin-bottom:24px;">
+        <div style="font-size:52px;margin-bottom:10px;">🔥</div>
+        <div
+          style="font-family:'Baloo 2',cursive;font-weight:900;font-size:16px;letter-spacing:2px;color:rgba(255,255,255,0.7);margin-bottom:8px;">
+          LIMITED TIME OFFER</div>
+        <h2 style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.6rem;color:white;line-height:1.3;">सीमित
+          समय ऑफर<br /><span style="color:var(--Y);">आज ही ऑर्डर करें!</span></h2>
+        <p style="font-size:14px;color:rgba(255,255,255,0.88);margin-top:10px;line-height:1.8;">⚠ समस्या जितनी पुरानी,
+          समाधान उतना समय ले सकता है।<br /><strong style="color:var(--Y);">आज शुरुआत करें।</strong></p>
+      </div>
+      <!-- Product image -->
+      <div style="display:flex;justify-content:center;position:relative;margin-bottom:0;">
+        <div style="position:relative;display:inline-block;">
+          <img src="./Image/logo.avif" alt="Neuro Support Formula" class="float-img"
+            style="width:190px;height:230px;object-fit:contain;filter:drop-shadow(0 16px 32px rgba(0,0,0,0.5));"
+            onerror="this.style.cssText='width:190px;height:230px;background:rgba(255,255,255,0.08);border-radius:24px;display:block;'" />
+          <div
+            style="position:absolute;top:0;right:-14px;background:var(--Y);color:var(--RD);font-family:'Baloo 2',cursive;font-weight:900;font-size:15px;width:62px;height:62px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;box-shadow:0 4px 16px rgba(0,0,0,0.3);">
+            <span>10%</span><span style="font-size:10px;">OFF</span>
+          </div>
+          <div
+            style="position:absolute;bottom:10px;left:-14px;background:#FFD700;color:#8B0000;font-family:'Baloo 2',cursive;font-weight:900;font-size:10px;padding:5px 10px;border-radius:50px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,0.2);">
+            👨‍⚕️ Doctor Supervised</div>
+        </div>
+      </div>
+      <div class="offer-strip">
+        <div class="offer-icon">🚚</div>
+        <div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.1rem;color:var(--Y);">FREE होम डिलीवरी</p>
+          <p style="font-size:13px;color:rgba(255,255,255,0.9);margin-top:4px;line-height:1.6;">पूरे भारत में — कोई
+            शिपिंग चार्ज नहीं! घर बैठे पाएं। Pan India Shipping उपलब्ध।</p>
+        </div>
+      </div>
+
+      <div class="offer-strip">
+        <div class="offer-icon">🎁</div>
+        <div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.1rem;color:var(--Y);">FREE Diet Chart</p>
+          <p style="font-size:13px;color:rgba(255,255,255,0.9);margin-top:4px;line-height:1.6;">विशेषज्ञ द्वारा तैयार
+            विशेष डाइट चार्ट — बिल्कुल मुफ्त! मूल कीमत ₹199 — आपको FREE।</p>
+        </div>
+      </div>
+
+      <div class="offer-strip">
+        <div class="offer-icon">📞</div>
+        <div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.1rem;color:var(--Y);">FREE काउंसलिंग
+            सपोर्ट</p>
+          <p style="font-size:13px;color:rgba(255,255,255,0.9);margin-top:4px;line-height:1.6;">हमारे विशेषज्ञ आपकी
+            समस्या सुनेंगे और व्यक्तिगत मार्गदर्शन देंगे।</p>
+        </div>
+      </div>
+
+      <div
+        style="background:var(--Y);border-radius:18px;padding:20px;display:flex;gap:14px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,0.25);margin-bottom:14px;">
+        <div
+          style="width:56px;height:56px;min-width:56px;background:var(--RD);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:28px;">
+          💰</div>
+        <div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.2rem;color:var(--RD);">10% एक्स्ट्रा छूट!
+          </p>
+          <p style="font-size:13px;color:var(--RD);margin-top:4px;line-height:1.6;font-weight:600;">सीमित समय के लिए
+            विशेष ऑफर। अभी ऑर्डर करें और बचत पाएं!</p>
+        </div>
+      </div>
+
+      <div class="offer-strip" style="margin-bottom:0;">
+        <div class="offer-icon">💵</div>
+        <div>
+          <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.1rem;color:var(--Y);">Cash on Delivery</p>
+          <p style="font-size:13px;color:rgba(255,255,255,0.9);margin-top:4px;line-height:1.6;">पैसे तभी दें जब प्रोडक्ट
+            आपके हाथ में हो! कोई ऑनलाइन पेमेंट का जोखिम नहीं।</p>
+        </div>
+      </div>
+
+      <div style="margin-top:20px;background:rgba(0,0,0,0.3);border-radius:16px;padding:16px;text-align:center;">
+        <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:14px;color:var(--Y);margin-bottom:10px;">⏳
+          सीमित स्टॉक उपलब्ध है!</p>
+        <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+          <span
+            style="background:rgba(255,255,255,0.15);color:white;font-size:12px;font-weight:600;padding:5px 12px;border-radius:50px;">✅
+            FREE Delivery</span>
+          <span
+            style="background:var(--Y);color:var(--RD);font-size:12px;font-weight:800;padding:5px 12px;border-radius:50px;">💰
+            10% OFF</span>
+          <span
+            style="background:rgba(255,255,255,0.15);color:white;font-size:12px;font-weight:600;padding:5px 12px;border-radius:50px;">💵
+            COD</span>
+          <span
+            style="background:rgba(255,255,255,0.15);color:white;font-size:12px;font-weight:600;padding:5px 12px;border-radius:50px;">🎁
+            Free Chart</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ SECTION 10: 🟢 CTA + ORDER FORM ══════════════════ -->
+    <div class="sep"></div>
+    <section class="sec-white" id="order">
+      <div class="sec-label">🟢 ऑर्डर फॉर्म — अभी भरें</div>
+      <h2 class="sec-head">अभी ऑर्डर करें<br /><span>और नर्वस सिस्टम को<br />संतुलन का समर्थन दें</span></h2>
+
+      <div
+        style="background:linear-gradient(135deg,var(--RD),var(--R));border-radius:20px;padding:20px;margin-bottom:22px;text-align:center;box-shadow:0 8px 24px rgba(200,16,46,0.3);">
+        <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.05rem;color:white;margin-bottom:6px;">📦
+          आपको मिलेगा — बिल्कुल FREE</p>
+        <p style="font-size:12px;color:rgba(255,255,255,0.85);margin-bottom:14px;">नाम और पता भरें — हमारी टीम कॉल करेगी
+        </p>
+        <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+          <span
+            style="background:rgba(255,255,255,0.2);color:white;font-size:12px;font-weight:600;padding:5px 12px;border-radius:50px;">✅
+            FREE डिलीवरी</span>
+          <span
+            style="background:var(--Y);color:var(--RD);font-size:12px;font-weight:800;padding:5px 12px;border-radius:50px;">10%
+            छूट</span>
+          <span
+            style="background:rgba(255,255,255,0.2);color:white;font-size:12px;font-weight:600;padding:5px 12px;border-radius:50px;">💵
+            COD</span>
+        </div>
+      </div>
+
+      <!-- What you get -->
+      <div style="background:var(--CR);border-radius:16px;padding:18px;margin-bottom:22px;border:2.5px solid var(--Y);">
+        <p style="font-family:'Baloo 2',cursive;font-weight:900;font-size:15px;color:var(--RD);margin-bottom:14px;">🎁
+          आपको मिलेगा:</p>
+        <div style="display:flex;flex-direction:column;gap:11px;">
+
+          <div style="display:flex;align-items:center;gap:10px;"><span
+              style="width:26px;height:26px;background:green;border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:13px;flex-shrink:0;font-weight:700;">✓</span>
+            <p style="font-size:14px;font-weight:600;color:#333;">FREE Diet Chart <span style="color:var(--R);">(₹199 की
+                कीमत — FREE)</span></p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;"><span
+              style="width:26px;height:26px;background:green;border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:13px;flex-shrink:0;font-weight:700;">✓</span>
+            <p style="font-size:14px;font-weight:600;color:#333;">FREE काउंसलिंग सपोर्ट</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;"><span
+              style="width:26px;height:26px;background:green;border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:13px;flex-shrink:0;font-weight:700;">✓</span>
+            <p style="font-size:14px;font-weight:600;color:#333;"><strong style="color:var(--R);">10%</strong> अतिरिक्त
+              छूट</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;"><span
+              style="width:26px;height:26px;background:green;border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:13px;flex-shrink:0;font-weight:700;">✓</span>
+            <p style="font-size:14px;font-weight:600;color:#333;">Cash on Delivery — Pan India Shipping</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;"><span
+              style="width:26px;height:26px;background:green;border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:13px;flex-shrink:0;font-weight:700;">✓</span>
+            <p style="font-size:14px;font-weight:600;color:#333;">FREE होम डिलीवरी</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <form action="">
+
+        <label style="font-weight:700;font-size:13px;color:var(--RD);display:block;margin-bottom:6px;">👤 आपका पूरा नाम
+          *</label>
+        <input type="text" placeholder="अपना नाम यहाँ लिखें" class="finput" />
+
+        <label style="font-weight:700;font-size:13px;color:var(--RD);display:block;margin-bottom:6px;">📱 मोबाइल नंबर
+          *</label>
+        <input type="tel" placeholder="10 अंकों का मोबाइल नंबर" class="finput" />
+
+        <div
+          style="background:#E8F5E9;border-radius:12px;padding:14px;margin-bottom:20px;display:flex;gap:10px;align-items:center;border-left:4px solid green;">
+          <span style="font-size:26px;">💵</span>
+          <div>
+            <p style="font-weight:800;color:#2e7d32;font-size:14px;">✅ Cash on Delivery Available</p>
+            <p style="font-size:12px;color:#555;margin-top:2px;">पैसे तभी दें जब प्रोडक्ट मिले — Pan India Shipping</p>
+          </div>
+        </div>
+
+        <button class="pulse-btn glow-btn"
+          style="width:100%;background:linear-gradient(135deg,var(--RD),var(--R));color:white;padding:20px;border-radius:16px;font-family:'Baloo 2',cursive;font-weight:900;font-size:1.2rem;border:none;cursor:pointer;letter-spacing:0.5px;">
+          🛒 अभी ऑर्डर करें — FREE डिलीवरी पाएं
+        </button>
+      </form>
+      <p style="text-align:center;font-size:12px;color:#999;margin-top:12px;">📞 ऑर्डर के बाद हमारी टीम 24 घंटे में कॉल
+        करेगी</p>
+    </section>
+
+    <!-- ══════════════════ SECTION 11: ⭐ REAL CUSTOMER RESULTS ══════════════════ -->
+    <div class="sep"></div>
+
+    <section class="sec-cream">
+      <div class="sec-label">⭐ वास्तविक ग्राहक परिणाम — Real Customer Results</div>
+      <h2 class="sec-head">सच्चे अनुभव,<br /><span>असली परिणाम</span></h2>
+
+      <div class="testi">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+          <div
+            style="width:86px;height:86px;min-width:86px;border-radius:50%;overflow:hidden;border:3px solid var(--R);box-shadow:0 4px 12px rgba(200,16,46,0.25);flex-shrink:0;">
+            <img src="./Image/Client1.png" alt="राजेश जी" style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='linear-gradient(135deg,#C8102E,#8B0000)';this.parentElement.innerHTML='<span style=&quot;display:flex;align-items:center;justify-content:center;width:100%;height:100%;color:white;font-family:Baloo 2,cursive;font-weight:900;font-size:22px;&quot;>R</span>'" />
+          </div>
+          <div>
+            <p style="font-family:'Baloo 2',cursive;font-weight:900;color:var(--RD);font-size:16px;">राजेश जी</p>
+            <p style="font-size:18px;color:#050505;">54 वर्ष, जयपुर</p>
+            <p style="color:#FFB800;font-size:15px;margin-top:2px;">⭐⭐⭐⭐⭐</p>
+          </div>
+          <div
+            style="margin-left:auto;background:var(--CR);border-radius:12px;padding:8px 12px;text-align:center;border:2px solid var(--R);">
+            <p style="font-family:'Baloo 2',cursive;font-weight:900;color:var(--R);font-size:22px;line-height:1;">3</p>
+            <p style="font-size:10px;color:#888;line-height:1.2;">महीने<br />में फर्क</p>
+          </div>
+        </div>
+        <p style="font-size:18px;color:#0b0b0b;line-height:1.9;border-left:4px solid var(--R);padding-left:12px;">"3
+          महीने
+          में फर्क महसूस हुआ। पहले जो कंपन थी वो काफी कम लगती है। हाथ अब पहले से ज़्यादा स्थिर हैं। बहुत अच्छा प्रोडक्ट
+          — Free Diet Chart भी बहुत काम आई।"</p>
+      </div>
+
+      <div class="testi">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+          <div
+            style="width:86px;height:86px;min-width:86px;border-radius:50%;overflow:hidden;border:3px solid var(--R);box-shadow:0 4px 12px rgba(200,16,46,0.25);flex-shrink:0;">
+            <img src="./Image/Client2.png" alt="अमित" style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='linear-gradient(135deg,#C8102E,#8B0000)';this.parentElement.innerHTML='<span style=&quot;display:flex;align-items:center;justify-content:center;width:100%;height:100%;color:white;font-family:Baloo 2,cursive;font-weight:900;font-size:22px;&quot;>A</span>'" />
+          </div>
+          <div>
+            <p style="font-family:'Baloo 2',cursive;font-weight:900;color:var(--RD);font-size:16px;">अमित</p>
+            <p style="font-size:18px;color:#040404;">38 वर्ष, दिल्ली</p>
+            <p style="color:#FFB800;font-size:15px;margin-top:2px;">⭐⭐⭐⭐⭐</p>
+          </div>
+        </div>
+        <p style="font-size:18px;color:#0b0b0b;line-height:1.9;border-left:4px solid var(--R);padding-left:12px;">"पहले
+          लोगों के सामने हाथ कांपने से बहुत डर लगता था, अब आत्मविश्वास लौटा है। Cash on Delivery ऑप्शन बहुत अच्छा था —
+          बिना किसी जोखिम के ट्राई कर सका।"</p>
+      </div>
+
+      <div class="testi" style="margin-bottom:0;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+          <div
+            style="width:86px;height:86px;min-width:86px;border-radius:50%;overflow:hidden;border:3px solid var(--R);box-shadow:0 4px 12px rgba(200,16,46,0.25);flex-shrink:0;">
+            <img src="./Image/Client3.png" alt="सुरेश जी" style="width:100%;height:100%;object-fit:cover;display:block;"
+              onerror="this.parentElement.style.background='linear-gradient(135deg,#C8102E,#8B0000)';this.parentElement.innerHTML='<span style=&quot;display:flex;align-items:center;justify-content:center;width:100%;height:100%;color:white;font-family:Baloo 2,cursive;font-weight:900;font-size:22px;&quot;>S</span>'" />
+          </div>
+          <div>
+            <p style="font-family:'Baloo 2',cursive;font-weight:900;color:var(--RD);font-size:16px;">सुरेश जी</p>
+            <p style="font-size:18px;color:#040404;">62 वर्ष, मुंबई</p>
+            <p style="color:#FFB800;font-size:15px;margin-top:2px;">⭐⭐⭐⭐⭐</p>
+          </div>
+        </div>
+        <p style="font-size:18px;color:#0b0b0b;line-height:1.9;border-left:4px solid var(--R);padding-left:12px;">
+          "डॉक्टर
+          की सलाह से लिया। कंपन में सुधार दिखा। Free काउंसलिंग से बहुत मदद मिली। घर पर डिलीवरी आ गई, कोई झंझट नहीं। COD
+          बहुत convenient था।"</p>
+      </div>
+    </section>
+    <!-- ══════════════════ SECTION 12: ❓ FAQ ══════════════════ -->
+    <div class="sep"></div>
+    <section class="sec-white">
+      <div class="sec-label">❓ अक्सर पूछे जाने वाले प्रश्न — FAQ</div>
+      <h2 class="sec-head">आपके सवाल,<br /><span>हमारे जवाब</span></h2>
+
+      <details>
+        <summary>क्या यह दवा हाथ कांपना पूरी तरह खत्म कर देती है? <span class="arr">▾</span></summary>
+        <div class="fb">यह नर्वस सिस्टम सपोर्ट और कंपकंपी नियंत्रण में सहायक है। परिणाम कारण और स्थिति पर निर्भर करते
+          हैं। नियमित उपयोग और डॉक्टर की सलाह के साथ बेहतर परिणाम मिल सकते हैं।</div>
+      </details>
+      <details>
+        <summary>कितने समय तक लेना होगा? <span class="arr">▾</span></summary>
+        <div class="fb">आमतौर पर 2–3 महीने नियमित उपयोग की सलाह दी जाती है। समस्या जितनी पुरानी होगी, समाधान में उतना
+          समय लग सकता है। इसीलिए आज ही शुरुआत करना जरूरी है।</div>
+      </details>
+      <details>
+        <summary>क्या इसके कोई साइड इफेक्ट हैं? <span class="arr">▾</span></summary>
+        <div class="fb">निर्देशानुसार लेने पर सामान्यतः सुरक्षित। यह एक आयुर्वेदिक फॉर्मूला है जो प्राकृतिक सामग्री से
+          बना है। चिकित्सकीय सलाह अवश्य लें, विशेष रूप से यदि आप अन्य दवाएं ले रहे हों।</div>
+      </details>
+      <details>
+        <summary>क्या यह Parkinson's में उपयोगी है? <span class="arr">▾</span></summary>
+        <div class="fb">यह न्यूरो सपोर्ट फॉर्मूला है जो नर्वस सिस्टम को सपोर्ट करता है। गंभीर रोग जैसे Parkinson's में
+          चिकित्सकीय परामर्श अनिवार्य है। यह डॉक्टर की दवा का विकल्प नहीं है।</div>
+      </details>
+      <details>
+        <summary>क्या COD (Cash on Delivery) उपलब्ध है? <span class="arr">▾</span></summary>
+        <div class="fb">हाँ! Cash on Delivery पूरे भारत में उपलब्ध है। आपको पहले कोई पैसा नहीं देना होगा। प्रोडक्ट मिलने
+          पर ही भुगतान करें — पूरी सुरक्षा के साथ।</div>
+      </details>
+      <details>
+        <summary>Diet Chart क्या होती है और कैसे मिलेगी? <span class="arr">▾</span></summary>
+        <div class="fb">ऑर्डर करने पर हमारी टीम आपसे संपर्क करेगी और विशेषज्ञ द्वारा तैयार Free Diet Chart आपको WhatsApp
+          पर या प्रोडक्ट के साथ भेजी जाएगी।</div>
+      </details>
+    </section>
+
+    <!-- ══════════════════ SECTION 13: FINAL BIG CTA ══════════════════ -->
+    <div class="sep"></div>
+    <section class="sec-red" style="text-align:center;">
+      <div style="font-size:56px;margin-bottom:14px;">🛒</div>
+      <h2
+        style="font-family:'Baloo 2',cursive;font-weight:900;font-size:1.7rem;color:white;line-height:1.3;margin-bottom:14px;">
+        अभी ऑर्डर करें<br />
+        <span style="color:var(--Y);">[ BUY NOW ]</span>
+      </h2>
+      <p style="font-size:14px;color:rgba(255,255,255,0.92);margin-bottom:24px;line-height:2;">
+        🚚 FREE होम डिलीवरी<br />
+        🎁 FREE Diet Chart<br />
+        💵 Cash on Delivery<br />
+        💰 10% एक्स्ट्रा छूट<br />
+        📞 FREE काउंसलिंग सपोर्ट
+      </p>
+      <a href="#order" style="text-decoration:none;display:block;">
+        <button class="pulse-btn"
+          style="background:var(--Y);color:var(--RD);font-family:'Baloo 2',cursive;font-weight:900;font-size:1.15rem;padding:18px 32px;border-radius:50px;border:none;cursor:pointer;box-shadow:0 8px 30px rgba(0,0,0,0.3);width:100%;max-width:360px;">
+          📋 अभी ऑर्डर फॉर्म भरें →
+        </button>
+      </a>
+      <p style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:16px;">⏳ सीमित स्टॉक — देर न करें!</p>
+    </section>
+
+    <!-- ══════════════════ DISCLAIMER ══════════════════ -->
+    <div class="sep"></div>
+    <section style="background:#0e0000;padding:24px 20px;">
+      <p style="font-family:'Baloo 2',cursive;font-weight:700;font-size:13px;color:var(--Y);margin-bottom:12px;">📝
+        Disclaimer — महत्वपूर्ण सूचना</p>
+      <p style="font-size:11px;color:#aaa;line-height:1.9;">यह उत्पाद किसी रोग का निदान, उपचार, इलाज या रोकथाम करने का
+        दावा नहीं करता। यह आयुर्वेदिक सपोर्ट फॉर्मूला है। गंभीर लक्षण होने पर योग्य चिकित्सक से परामर्श करें। परिणाम
+        व्यक्ति अनुसार भिन्न हो सकते हैं। This product is not intended to diagnose, treat, cure or prevent any disease.
+        Use under medical supervision.</p>
+      <div
+        style="border-top:1px solid #330000;margin-top:18px;padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <p style="font-size:11px;color:#555;">© 2024 SS Herbal India<br />All Rights Reserved</p>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <span
+            style="background:#1a0000;color:#888;font-size:10px;padding:3px 9px;border-radius:50px;border:1px solid #330000;">AYUSH</span>
+          <span
+            style="background:#1a0000;color:#888;font-size:10px;padding:3px 9px;border-radius:50px;border:1px solid #330000;">GMP</span>
+          <span
+            style="background:#1a0000;color:#888;font-size:10px;padding:3px 9px;border-radius:50px;border:1px solid #330000;">ISO</span>
+          <span
+            style="background:#1a0000;color:#888;font-size:10px;padding:3px 9px;border-radius:50px;border:1px solid #330000;">Lab
+            Tested</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════ STICKY BOTTOM BAR ══════════════════ -->
+    <div class="sticky">
+      <div>
+        <div
+          style="background:rgba(255,255,255,0.15);border-radius:8px;padding:5px 10px;font-family:'Baloo 2',cursive;font-weight:700;font-size:13px;color:white;"
+          id="timer">⏰ ऑफर: 09:59</div>
+        <p style="font-size:10px;color:rgba(255,255,255,0.8);margin-top:3px;">FREE Delivery + 10% OFF + COD</p>
+      </div>
+      <a href="#order" style="text-decoration:none;">
+        <button class="pulse-btn"
+          style="background:var(--Y);color:var(--RD);font-family:'Baloo 2',cursive;font-weight:900;font-size:15px;border:none;border-radius:50px;padding:13px 24px;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,0.3);">ऑर्डर
+          करें →</button>
+      </a>
+    </div>
+
+  </div><!-- end .page -->
+
+  <script>
+    // Countdown timer
+    let secs = 9 * 60 + 59;
+    const timerEl = document.getElementById('timer');
+    setInterval(() => {
+      if (secs <= 0) { secs = 9 * 60 + 59; return; }
+      secs--;
+      const m = String(Math.floor(secs / 60)).padStart(2, '0');
+      const s = String(secs % 60).padStart(2, '0');
+      timerEl.textContent = `⏰ ऑफर: ${m}:${s}`;
+    }, 1000);
+
+    // Scroll fade-in
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.opacity = '1';
+          e.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.07 });
+
+    document.querySelectorAll('section,.testi,.ing-card,.offer-strip,.pain-card,.cert-card,.sym-row').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(26px)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      obs.observe(el);
+    });
+  </script>
+</body>
+
+</html>
