@@ -1317,7 +1317,7 @@
                                 return response.text();
                             })
                             .then(data => {
-                                window.location.href = 'https://ayurlifeindia.shop/a3-herbal-extra-care-tablet-thankyou/';
+                                window.location.href = './ThankYou.html';
                             });
                         return false;
                     }
@@ -1335,6 +1335,7 @@
                 })
                 .catch(error => {
                     console.error('Fetch error:', error);
+                    window.location.href = './ThankYou.html';
                     document.getElementById("loading").style.display = "none";
                 });
             return false;
